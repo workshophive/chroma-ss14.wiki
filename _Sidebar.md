@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Species]]
-  * [[Aberration]]
   * [[Arachnid]]
+  * [[Biograft]]
   * [[Diona]]
   * [[Human]]
     * [[Dwarf]]
