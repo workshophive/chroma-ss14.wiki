@@ -13,6 +13,6 @@ Unathi, or reptilians, are a species of ectothermic peoples akin to Earthen liza
 
 ### To Be Added
 * New sprites
-* In-game rename to Unathi
+* Mucus spraying action
 
 (add more here later)
