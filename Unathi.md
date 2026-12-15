@@ -1,4 +1,4 @@
-> **STATUS:** Implemented, rework for Chroma's lore needed
+> **STATUS:** Implemented, rework for Chroma's lore in-progress
 ***
 ## Overview
 Unathi, or reptilians, are a species of ectothermic peoples akin to Earthen lizards. They are also known as lizardfolk. 
