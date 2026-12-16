@@ -1,5 +1,8 @@
 * [[Home]]
+---
 * [[Species]]
+  * [[Species Design]]
+---
   * [[Arachnid]]
   * [[Biograft]]
   * [[Diona]]
